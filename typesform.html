@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dashboard Form</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Bootstrap + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      background-color: #283478;
+    }
+
+    .sidebar {
+      height: 100vh;
+      background: #343a40;
+      color: white;
+      padding: 20px;
+    }
+
+    .sidebar h4 {
+      color: #fff;
+    }
+
+    .form-card {
+      background: white;
+      border-radius: 12px;
+      padding: 25px;
+      box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+    }
+
+    .form-control:focus {
+      box-shadow: none;
+      border-color: #0d6efd;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="container-fluid">
+  <div class="row">
+
+    <!-- Sidebar -->
+    <div class="col-md-3 sidebar">
+      <h4><i class="bi bi-speedometer2"></i> Dashboard</h4>
+      <hr>
+      <p><i class="bi bi-person"></i> Profile</p>
+      <p><i class="bi bi-gear"></i> Settings</p>
+      <p><i class="bi bi-box-arrow-right"></i> Logout</p>
+    </div>
+
+    <!-- Main Form -->
+    <div class="col-md-9 p-4">
+      <div class="form-card">
+
+        <h3 class="mb-4">User Form</h3>
+
+        <form class="row g-3">
+
+          <!-- Name -->
+          <div class="col-md-6">
+            <label class="form-label">Full Name</label>
+            <input type="text" class="form-control">
+          </div>
+
+          <!-- Email -->
+          <div class="col-md-6">
+            <label class="form-label">Email</label>
+            <input type="email" class="form-control">
+          </div>
+
+          <!-- Password -->
+          <div class="col-md-6">
+            <label class="form-label">Password</label>
+            <input type="password" class="form-control">
+          </div>
+
+          <!-- Phone -->
+          <div class="col-md-6">
+            <label class="form-label">Phone</label>
+            <input type="tel" class="form-control">
+          </div>
+
+          <!-- Date -->
+          <div class="col-md-4">
+            <label class="form-label">DOB</label>
+            <input type="date" class="form-control">
+          </div>
+
+          <!-- Time -->
+          <div class="col-md-4">
+            <label class="form-label">Time</label>
+            <input type="time" class="form-control">
+          </div>
+
+          <!-- Number -->
+          <div class="col-md-4">
+            <label class="form-label">Age</label>
+            <input type="number" class="form-control">
+          </div>
+
+          <!-- Select -->
+          <div class="col-md-6">
+            <label class="form-label">Country</label>
+            <select class="form-select">
+              <option>India</option>
+              <option>USA</option>
+              <option>UK</option>
+            </select>
+          </div>
+
+          <!-- File -->
+          <div class="col-md-6">
+            <label class="form-label">Upload File</label>
+            <input type="file" class="form-control">
+          </div>
+
+          <!-- Radio -->
+          <div class="col-md-6">
+            <label class="form-label d-block">Gender</label>
+            <input type="radio" name="g"> Male
+            <input type="radio" name="g" class="ms-3"> Female
+          </div>
+
+          <!-- Checkbox -->
+          <div class="col-md-6">
+            <label class="form-label d-block">Skills</label>
+            <input type="checkbox"> HTML
+            <input type="checkbox" class="ms-2"> CSS
+            <input type="checkbox" class="ms-2"> JS
+          </div>
+
+          <!-- Range -->
+          <div class="col-12">
+            <label class="form-label">Experience</label>
+            <input type="range" class="form-range">
+          </div>
+
+          <!-- Color -->
+          <div class="col-md-6">
+            <label class="form-label">Favorite Color</label>
+            <input type="color" class="form-control form-control-color">
+          </div>
+
+          <!-- URL -->
+          <div class="col-md-6">
+            <label class="form-label">Portfolio</label>
+            <input type="url" class="form-control">
+          </div>
+
+          <!-- Textarea -->
+          <div class="col-12">
+            <label class="form-label">About</label>
+            <textarea class="form-control"></textarea>
+          </div>
+
+          <!-- Switch -->
+          <div class="col-12">
+            <div class="form-check form-switch">
+              <input class="form-check-input" type="checkbox">
+              <label class="form-check-label">Enable Notifications</label>
+            </div>
+          </div>
+
+          <!-- Submit -->
+          <div class="col-12 text-end">
+            <button class="btn btn-primary px-4">Submit</button>
+          </div>
+
+        </form>
+
+      </div>
+    </div>
+
+  </div>
+</div>
+
+</body>
+</html>
